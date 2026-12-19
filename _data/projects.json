@@ -328,7 +328,7 @@
     "tags": [
       "inteligencia artificial"
     ],
-    "stars": 65
+    "stars": 66
   },
   {
     "name": "Emotional Transmutation",
@@ -340,7 +340,7 @@
     "tags": [
       "inteligencia artificial"
     ],
-    "stars": 1
+    "stars": 2
   },
   {
     "name": "gnome-pomodoro-music",
@@ -511,7 +511,7 @@
     "image": "../img/proyectos/git-history-browser-extension.png",
     "url": "https://chromewebstore.google.com/detail/git-history-browser-exten/laghnmifffncfonaoffcndocllegejnf",
     "github": "https://github.com/LuisReinoso/git-history-browser-extension",
-    "stars": 119,
+    "stars": 120,
     "date": "Febrero 2019",
     "tags": [
       "javascript",
