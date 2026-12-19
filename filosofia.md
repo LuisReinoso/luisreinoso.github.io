@@ -12,6 +12,8 @@ Lo escribo porque creo que vale la pena decir en voz alta lo que pensamos sobre 
 
 Si algo de esto resuena contigo, me alegrará saberlo. Si algo te parece insuficiente o contradictorio, también: esa conversación es, precisamente, el ejercicio del libre albedrío que este texto intenta proteger.
 
+Llevé esa precisión un paso más allá y [formalicé este código en Lean 4](https://github.com/LuisReinoso/libre-albedrio-lean): cada artículo es una regla que se puede calcular, y un asistente de pruebas comprueba lo que se sigue de ellas. Encontró cinco tensiones entre artículos que todavía tengo que resolver, como la atención médica de urgencia frente al derecho absoluto sobre el propio cuerpo.
+
 ---
 
 # CÓDIGO DE LIBERTAD Y LIBRE ALBEDRÍO

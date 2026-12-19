@@ -1,5 +1,58 @@
 [
   {
+    "name": "Libre albedrío en Lean",
+    "description": "Mi Código de Libertad y Libre Albedrío formalizado en Lean 4: cada artículo es una regla que se puede calcular, y Lean demuestra cinco tensiones entre artículos, como la atención médica de urgencia frente al derecho absoluto sobre el propio cuerpo.",
+    "image": "../img/proyectos/libre-albedrio-lean.png",
+    "url": "https://luisreinoso.dev/filosofia/",
+    "github": "https://github.com/LuisReinoso/libre-albedrio-lean",
+    "date": "Diciembre 2026",
+    "tags": [
+      "lean",
+      "filosofía",
+      "verificación formal"
+    ]
+  },
+  {
+    "name": "cuidadatos",
+    "description": "Revisa antes de publicar que un proyecto de datos cívicos no exponga datos personales: cédulas, RUC de personas naturales, nombres al lado de un RUC enmascarado y aviso de privacidad, con la base en la LOPDP. Corre como acción de GitHub y detiene la publicación si encuentra algo.",
+    "image": "../img/proyectos/cuidadatos.png",
+    "github": "https://github.com/LuisReinoso/cuidadatos",
+    "date": "Diciembre 2026",
+    "tags": [
+      "python",
+      "privacidad",
+      "ecuador",
+      "datos abiertos"
+    ]
+  },
+  {
+    "name": "Ojo al Lote",
+    "description": "¿Le quieren vender un lote en Quito? Escribe el número de predio y compara lo anunciado con el catastro y el PUGS 2024 del Municipio: fraccionamiento, lote mínimo, zonas de riesgo y qué documentos pedir antes de pagar. No usa datos personales.",
+    "image": "../img/proyectos/ojo-al-lote.gif",
+    "url": "https://luisreinoso.dev/ojo-al-lote/",
+    "github": "https://github.com/LuisReinoso/ojo-al-lote",
+    "date": "Diciembre 2026",
+    "tags": [
+      "javascript",
+      "mapas",
+      "datos abiertos",
+      "ecuador"
+    ]
+  },
+  {
+    "name": "Ojo al Gasto",
+    "description": "Control ciudadano de las compras públicas municipales: muestra en qué gasta cada cantón con datos del SERCOP y la LOTAIP, sugiere qué preguntar y arma en el navegador la solicitud de acceso a la información, sin que tus datos salgan de tu equipo.",
+    "image": "../img/proyectos/ojo-al-gasto.gif",
+    "url": "https://luisreinoso.dev/ojo-al-gasto/",
+    "github": "https://github.com/LuisReinoso/ojo-al-gasto",
+    "date": "Octubre 2026",
+    "tags": [
+      "python",
+      "datos abiertos",
+      "ecuador"
+    ]
+  },
+  {
     "name": "Vibración",
     "description": "Cimática en el navegador: pones música y ves el patrón que forma el agua. Dos simulaciones lado a lado, modos de Chladni sobre placa seca y ondas de Faraday en líquido, porque los videos de cimática suelen confundirlas. Todo en WebGL2, sin paso de build ni servidor.",
     "image": "../img/proyectos/vibracion.gif",
