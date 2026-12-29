@@ -11,4 +11,4 @@ have built since 2015, almost all of them open source: a live events app, server
 on my own machine, browser extensions with thousands of installs, Angular tools published on npm,
 Obsidian plugins, and tools that put Ecuador's public data in people's hands. Use the tags to filter.
 
-Hiring or have a question? Write to me at [lreinoso.calero@gmail.com](mailto:lreinoso.calero@gmail.com).
+Hiring or have a question? Write to me at [lreinoso.calero@gmail.com](mailto:lreinoso.calero@gmail.com){: data-umami-event="contacto-correo"}.

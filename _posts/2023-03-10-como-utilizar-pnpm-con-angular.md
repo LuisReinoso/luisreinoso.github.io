@@ -1,5 +1,6 @@
 ---
 title: Como utilizar pnpm con Angular
+description: "Cómo usar pnpm con Angular CLI: crear un proyecto nuevo o migrar uno de npm, y qué hacer si no arranca. En mi prueba instaló en 2,2 s; npm tardó 14 s."
 date: 2023-03-10 00:46:00 Z
 permalink: "/how-to-use-angular/"
 categories:

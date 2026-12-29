@@ -32,7 +32,7 @@ layout: default
             <a href="/static/projects/{{ i.image }}" class="thickbox" aria-label="Enlarge the image of {{ t.name }}">
               <div class="project-img bordered" style="background-image: url('/static/projects/{{ i.image }}');"></div>
             </a>
-            <a class="project-detail" href="{{ p_url }}"><h3 class="project-headlines">{{ t.name }}</h3></a>
+            <a class="project-detail" href="{{ p_url }}" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ t.name | escape }}" data-umami-event-destino="titulo"><h3 class="project-headlines">{{ t.name }}</h3></a>
             <div class="project-content">
               <p class="project-description">{{ t.description }}</p>
               <div class="tag-holder">
@@ -43,10 +43,10 @@ layout: default
             </div>
             <div class="project-footer">
               {% if i.url %}
-              <a href="{{ i.url }}" class="project-link mr-4" target="_blank" title="Open the site">:earth_americas:</a>
+              <a href="{{ i.url }}" class="project-link mr-4" target="_blank" title="Open the site" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ t.name | escape }}" data-umami-event-destino="sitio">:earth_americas:</a>
               {% endif %}
               {% if i.github %}
-              <a href="{{ i.github }}" class="project-link mr-4" target="_blank" title="Code on GitHub"><i class="fa fa-lg fa-github"></i></a>
+              <a href="{{ i.github }}" class="project-link mr-4" target="_blank" title="Code on GitHub" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ t.name | escape }}" data-umami-event-destino="github"><i class="fa fa-lg fa-github"></i></a>
               {% endif %}
               {% if i.stars %}
               <div class="stars">

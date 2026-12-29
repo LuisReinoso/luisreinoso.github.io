@@ -52,6 +52,8 @@ urls:
   url: "/store/"
 - text: Feed
   url: "/feed.xml"
+- text: English
+  url: "/en/projects/"
 urls_en:
 - text: Projects
   url: "/en/projects/"

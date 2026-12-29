@@ -30,6 +30,15 @@ layout: default
   {% include share-page.html %}
 </div>
 
+<div class="panel-body">
+  <h4>Sobre el autor</h4>
+  <p>
+    Soy Luis Reinoso, desarrollador full-stack en Quito. Mira
+    <a href="/project/" data-umami-event="ver-proyectos" data-umami-event-origen="post">mis proyectos</a>
+    (<a href="/en/projects/" data-umami-event="ver-proyectos" data-umami-event-origen="post-en">in English</a>).
+  </p>
+</div>
+
 {% assign hasSimilar = '' %} {% for post in site.posts %} {% assign
 postHasSimilar = false %} {% for tag in post.categories %} {% for thisTag in
 page.categories %} {% if postHasSimilar == false and hasSimilar.size < 6 and
