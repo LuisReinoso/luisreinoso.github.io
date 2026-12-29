@@ -1,0 +1,476 @@
+[
+  {
+    "source": "Nómada events",
+    "name": "Nómada Events",
+    "description": "Events app for Quito: concerts, theater, fairs and museums. Built end to end, from the PostgreSQL database to the PWA. 14,000+ active users.",
+    "tags": [
+      "angular",
+      "typescript",
+      "supabase",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "GPU Model Autoscaler",
+    "name": "GPU Model Autoscaler",
+    "description": "Go proxy that balances LLM requests across vLLM workers, and starts or stops GPU machines as load changes.",
+    "tags": [
+      "go",
+      "llm",
+      "self-hosted"
+    ]
+  },
+  {
+    "source": "Study RAG Server",
+    "name": "Study RAG Server",
+    "description": "Ask questions to your own notes. Self-hosted, open models only (llama.cpp or Ollama), with a swappable LLM and vector store.",
+    "tags": [
+      "rag",
+      "llm",
+      "open models",
+      "typescript",
+      "self-hosted"
+    ]
+  },
+  {
+    "source": "Browser Extensión",
+    "name": "Git History Browser Extension",
+    "description": "Adds a button to GitHub that opens the history of any file. 7,000+ installs.",
+    "tags": [
+      "javascript",
+      "browser extension"
+    ]
+  },
+  {
+    "source": "Libre albedrío en Lean",
+    "name": "Free Will in Lean",
+    "description": "My Code of Freedom and Free Will formalized in Lean 4: each article is a rule that can be computed, and Lean proves five tensions between articles, such as urgent medical care against the absolute right over one's own body.",
+    "tags": [
+      "lean",
+      "philosophy",
+      "formal verification"
+    ]
+  },
+  {
+    "source": "cuidadatos",
+    "name": "cuidadatos",
+    "description": "Checks that a civic data project does not expose personal data before it is published: ID numbers, tax IDs, names next to a masked tax ID, and the privacy notice. Runs as a GitHub Action and stops the release if it finds something.",
+    "tags": [
+      "python",
+      "privacy",
+      "ecuador",
+      "open data"
+    ]
+  },
+  {
+    "source": "Ojo al Lote",
+    "name": "Ojo al Lote",
+    "description": "Is someone selling you a plot of land in Quito? Enter the property number and compare the ad with the city's public records: subdivision, minimum lot size, risk zones and which documents to ask for before paying.",
+    "tags": [
+      "javascript",
+      "maps",
+      "open data",
+      "ecuador"
+    ]
+  },
+  {
+    "source": "Ojo al Gasto",
+    "name": "Ojo al Gasto",
+    "description": "Citizen oversight of municipal purchases in Ecuador: shows what each canton spends on using public data, suggests what to ask, and writes the information request in the browser, so your data never leaves your computer.",
+    "tags": [
+      "python",
+      "open data",
+      "ecuador"
+    ]
+  },
+  {
+    "source": "Vibración",
+    "name": "Vibración",
+    "description": "Cymatics in the browser: play music and watch the pattern the water forms. Two simulations side by side, Chladni modes on a dry plate and Faraday waves in liquid. Written in WebGL2 with no build step or server.",
+    "tags": [
+      "javascript",
+      "webgl",
+      "audio",
+      "simulation"
+    ]
+  },
+  {
+    "source": "Firesite",
+    "name": "Firesite",
+    "description": "Where to place a wildfire detection camera, calculated from 15 years of NASA FIRMS fire history.",
+    "tags": [
+      "python",
+      "open data",
+      "maps"
+    ]
+  },
+  {
+    "source": "Mi Derecho Vial",
+    "name": "Mi Derecho Vial",
+    "description": "Ecuador's traffic law in your hand during a police stop, with an evidence file ready for your lawyer. Works offline.",
+    "tags": [
+      "pwa",
+      "typescript",
+      "offline"
+    ]
+  },
+  {
+    "source": "qnnkit",
+    "name": "qnnkit",
+    "description": "Reusable raw-QNN inference for Android: run your models on the Qualcomm Hexagon NPU, with no server and no connection.",
+    "tags": [
+      "android",
+      "c++",
+      "npu",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "Awesome Ecuador",
+    "name": "Awesome Ecuador",
+    "description": "Curated list of communities, open source projects, open government and events in Ecuador's tech scene.",
+    "tags": [
+      "ecuador",
+      "open source",
+      "community"
+    ]
+  },
+  {
+    "source": "Obsidian Study RAG",
+    "name": "Obsidian Study RAG",
+    "description": "Obsidian plugin to query your vault through the self-hosted RAG server.",
+    "tags": [
+      "obsidian",
+      "rag",
+      "llm",
+      "typescript"
+    ]
+  },
+  {
+    "source": "RustDesk Self-Hosted Toolkit",
+    "name": "RustDesk Self-Hosted Toolkit",
+    "description": "Scripts to set up and debug your own RustDesk server over Tailscale, with a client installer that detects the glibc version.",
+    "tags": [
+      "shell script",
+      "linux",
+      "self-hosted"
+    ]
+  },
+  {
+    "source": "ENIGHUR 2024-2025",
+    "name": "ENIGHUR 2024-2025",
+    "description": "Reproducible analysis of Ecuador's household survey: why the average income of $1,135 does not describe the typical home.",
+    "tags": [
+      "python",
+      "open data",
+      "ecuador"
+    ]
+  },
+  {
+    "source": "Study Server",
+    "name": "Study Server",
+    "description": "Self-hosted backend that generates summaries, flashcards and quiz questions for study apps.",
+    "tags": [
+      "typescript",
+      "artificial intelligence",
+      "open models",
+      "ollama"
+    ]
+  },
+  {
+    "source": "Window Watcher",
+    "name": "Window Watcher",
+    "description": "Moves each new window to the workspace you launched it from. Zero CPU when idle, driven by X11 events.",
+    "tags": [
+      "shell script",
+      "linux",
+      "x11"
+    ]
+  },
+  {
+    "source": "Manzanitos",
+    "name": "Manzanitos",
+    "description": "Food expiration tracker built as a PWA, with Todoist as the backend.",
+    "tags": [
+      "pwa",
+      "javascript"
+    ]
+  },
+  {
+    "source": "Budget Builder",
+    "name": "Budget Builder",
+    "description": "Personal budget in Angular with Signals and Tailwind, used like a spreadsheet.",
+    "tags": [
+      "angular",
+      "typescript",
+      "tailwind"
+    ]
+  },
+  {
+    "source": "Asamblea Abierta",
+    "name": "Asamblea Abierta",
+    "description": "Transparency platform for Ecuador's National Assembly: AI transcription that identifies who is speaking.",
+    "tags": [
+      "python",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "Law of One Illustrated",
+    "name": "Law of One Illustrated",
+    "description": "Illustrated books that explain the concepts of the Ra material visually.",
+    "tags": [
+      "python",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "Scoop Shop Tracker",
+    "name": "Scoop Shop Tracker",
+    "description": "Ice cream shop management: inventory, sales and flavors.",
+    "tags": [
+      "typescript",
+      "react"
+    ]
+  },
+  {
+    "source": "Obsidian Speed Reading",
+    "name": "Obsidian Speed Reading",
+    "description": "RSVP reader for Obsidian with retrieval practice, streaks and a link to the study tools.",
+    "tags": [
+      "typescript",
+      "obsidian"
+    ]
+  },
+  {
+    "source": "What Is My Tech Stack",
+    "name": "What Is My Tech Stack",
+    "description": "CLI that analyzes a project's stack and summarizes it. Useful for CVs and documentation.",
+    "tags": [
+      "typescript",
+      "artificial intelligence",
+      "nodejs"
+    ]
+  },
+  {
+    "source": "Sessions Picker",
+    "name": "Sessions Picker",
+    "description": "Scripts to manage Claude Code sessions from your phone over SSH.",
+    "tags": [
+      "shell script",
+      "tmux",
+      "claude code"
+    ]
+  },
+  {
+    "source": "Copy Console",
+    "name": "Copy Console",
+    "description": "Captures and copies console logs with pattern matching. Firefox and Chrome.",
+    "tags": [
+      "browser extension"
+    ]
+  },
+  {
+    "source": "GitHub Stars Semantic Search",
+    "name": "GitHub Stars Semantic Search",
+    "description": "Find your GitHub stars by describing them in natural language.",
+    "tags": [
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "Emotional Transmutation",
+    "name": "Emotional Transmutation",
+    "description": "Transforms negative emotions using the Hermetic principles of polarity and rhythm.",
+    "tags": [
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "gnome-pomodoro-music",
+    "name": "gnome-pomodoro-music",
+    "description": "Plays music during pomodoros and breaks in gnome-pomodoro.",
+    "tags": [
+      "shell script",
+      "linux"
+    ]
+  },
+  {
+    "source": "Task Manager",
+    "name": "Task Manager",
+    "description": "Generates subtasks so you can follow them one by one.",
+    "tags": [
+      "electron",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "family-talk",
+    "name": "family-talk",
+    "description": "Conversation game for families, built on peer-reviewed research in relationship psychology.",
+    "tags": [
+      "angular",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "ng-error-fixer-vscode",
+    "name": "ng-error-fixer-vscode",
+    "description": "Runs the ng-error-fixer CLI from VS Code.",
+    "tags": [
+      "angular",
+      "typescript",
+      "vscode"
+    ]
+  },
+  {
+    "source": "jest-argos-gnome-extension",
+    "name": "jest-argos-gnome-extension",
+    "description": "Shows Jest test results in the GNOME top bar.",
+    "tags": [
+      "shell script",
+      "jest",
+      "linux"
+    ]
+  },
+  {
+    "source": "vscode-ng-file-switcher",
+    "name": "vscode-ng-file-switcher",
+    "description": "Jumps between the component, template and styles of an Angular file.",
+    "tags": [
+      "angular",
+      "typescript",
+      "vscode"
+    ]
+  },
+  {
+    "source": "ng-filename-parser",
+    "name": "ng-filename-parser",
+    "description": "Parser for Angular's file naming convention.",
+    "tags": [
+      "angular",
+      "typescript"
+    ]
+  },
+  {
+    "source": "Open mercadito",
+    "name": "Open mercadito",
+    "description": "Open catalog where neighborhood stores can publish their products.",
+    "tags": [
+      "angular",
+      "typescript",
+      "firebase"
+    ]
+  },
+  {
+    "source": "covid-19-community-tracker",
+    "name": "covid-19-community-tracker",
+    "description": "Self-reporting to see whether there are suspected cases nearby, without exposing anyone's data.",
+    "tags": [
+      "angular",
+      "typescript",
+      "firebase"
+    ]
+  },
+  {
+    "source": "ng-stories-schematics",
+    "name": "ng-stories-schematics",
+    "description": "Schematics that generate Storybook stories in Angular projects.",
+    "tags": [
+      "angular",
+      "typescript"
+    ]
+  },
+  {
+    "source": "upload-file-cli",
+    "name": "upload-file-cli",
+    "description": "Unofficial file.io CLI to upload files from the terminal.",
+    "tags": [
+      "nodejs",
+      "javascript"
+    ]
+  },
+  {
+    "source": "CLI Text-To-Speech Watson",
+    "name": "Watson Text-To-Speech CLI",
+    "description": "Command line interface for IBM Watson Text To Speech.",
+    "tags": [
+      "nodejs",
+      "javascript"
+    ]
+  },
+  {
+    "source": "Plazas rural ec",
+    "name": "Plazas rural ec",
+    "description": "Voting and information about the placements for Ecuador's rural medical service year.",
+    "tags": [
+      "angular",
+      "nodejs",
+      "sailsjs"
+    ]
+  },
+  {
+    "source": "ngx-changelog",
+    "name": "ngx-changelog",
+    "description": "Shows your Angular app's changelog as a timeline.",
+    "tags": [
+      "angular",
+      "nodejs",
+      "javascript"
+    ]
+  },
+  {
+    "source": "Waterline Query Parser",
+    "name": "Waterline Query Parser",
+    "description": "Generates search queries compatible with the Waterline query language.",
+    "tags": [
+      "nodejs",
+      "sailsjs",
+      "javascript"
+    ]
+  },
+  {
+    "source": "time-to-days",
+    "name": "time-to-days",
+    "description": "Converts hours, months and years to days.",
+    "tags": [
+      "javascript"
+    ]
+  },
+  {
+    "source": "bitmask",
+    "name": "bitmask",
+    "description": "Encodes data in a few digits.",
+    "tags": [
+      "javascript",
+      "typescript"
+    ]
+  },
+  {
+    "source": "generator-angular-sails",
+    "name": "generator-angular-sails",
+    "description": "Yeoman CRUD generator for Angular modules on Sails.js.",
+    "tags": [
+      "javascript",
+      "angular"
+    ]
+  },
+  {
+    "source": "Generador de horarios",
+    "name": "Class Schedule Generator",
+    "description": "Builds a student's best timetable from the possible courses and their hours.",
+    "tags": [
+      "java",
+      "artificial intelligence"
+    ]
+  },
+  {
+    "source": "Battery Alert",
+    "name": "Battery Alert",
+    "description": "Warns you when the battery is about to finish charging.",
+    "tags": [
+      "shell script",
+      "linux"
+    ]
+  }
+]

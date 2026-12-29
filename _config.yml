@@ -52,6 +52,13 @@ urls:
   url: "/store/"
 - text: Feed
   url: "/feed.xml"
+urls_en:
+- text: Projects
+  url: "/en/projects/"
+- text: GitHub
+  url: "https://github.com/LuisReinoso"
+- text: Español
+  url: "/project/"
 url: https://luisreinoso.dev
 baseurl: 
 paginate: 20

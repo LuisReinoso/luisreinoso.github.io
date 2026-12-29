@@ -1,5 +1,6 @@
+{% if page.lang == 'en' %}{% assign nav_urls = site.urls_en %}{% else %}{% assign nav_urls = site.urls %}{% endif -%}
 <!DOCTYPE html>
-<html>
+<html{% if page.lang %} lang="{{ page.lang }}"{% endif %}>
   <head>
     <meta charset="utf-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
@@ -97,7 +98,7 @@
         <div class="navbar-header">
           <a class="navbar-brand" href="/"> </a>
           <ul class="nav navbar-nav navbar-links">
-            {% for i in site.urls %}
+            {% for i in nav_urls %}
             <li><a href="{{ i.url }}">{{ i.text }}</a></li>
             {% endfor %}
           </ul>
@@ -135,8 +136,8 @@
 
           <br />
 
-          <strong>Navegación</strong><br />
-          {% for i in site.urls %}
+          <strong>{% if page.lang == 'en' %}Navigation{% else %}Navegación{% endif %}</strong><br />
+          {% for i in nav_urls %}
           <div class="site-url-container">
             :small_blue_diamond:
             <a class="site-url" href="{{ i.url }}">{{ i.text }}</a><br />

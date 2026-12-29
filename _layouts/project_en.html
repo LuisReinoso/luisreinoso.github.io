@@ -1,0 +1,68 @@
+---
+layout: default
+---
+{% comment %} Text comes from _data/projects_en.json; images, links, stars and dates from _data/projects.json. {% endcomment %}
+<article class="post">
+
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <hr />
+  </header>
+
+  <div class="post-content">
+    {{ content }}
+
+    <div class="projects">
+      {% assign all_tags = "" | split: "" %}
+      {% for t in site.data.projects_en %}{% assign all_tags = all_tags | concat: t.tags %}{% endfor %}
+      {% assign all_tags = all_tags | uniq | sort %}
+      <div id="tag-filter" class="tag-group">
+        <span class="tag-filter tag-cloud all label label-primary label-success">all</span>
+        {% for tag in all_tags %}
+        <span class="tag-filter tag-cloud label label-primary" data-tag="{{ tag }}">{{ tag }}</span>
+        {% endfor %}
+      </div>
+
+      <div class="projects-container">
+        {% for t in site.data.projects_en %}
+        {% assign i = site.data.projects | where: "name", t.source | first %}
+        {% assign p_url = i.url | default: i.github %}
+        <div class="project-item" data-tags='{{ t.tags | jsonify }}'>
+          <div class="project-inner">
+            <a href="/static/projects/{{ i.image }}" class="thickbox" aria-label="Enlarge the image of {{ t.name }}">
+              <div class="project-img bordered" style="background-image: url('/static/projects/{{ i.image }}');"></div>
+            </a>
+            <a class="project-detail" href="{{ p_url }}"><h3 class="project-headlines">{{ t.name }}</h3></a>
+            <div class="project-content">
+              <p class="project-description">{{ t.description }}</p>
+              <div class="tag-holder">
+                {% for j in t.tags %}
+                <span class="tag-filter label label-primary" data-tag="{{ j }}">{{ j }}</span>
+                {% endfor %}
+              </div>
+            </div>
+            <div class="project-footer">
+              {% if i.url %}
+              <a href="{{ i.url }}" class="project-link mr-4" target="_blank" title="Open the site">:earth_americas:</a>
+              {% endif %}
+              {% if i.github %}
+              <a href="{{ i.github }}" class="project-link mr-4" target="_blank" title="Code on GitHub"><i class="fa fa-lg fa-github"></i></a>
+              {% endif %}
+              {% if i.stars %}
+              <div class="stars">
+                <div>:star:</div>
+                <div>{{ i.stars }}</div>
+              </div>
+              {% endif %}
+              <div class="space"></div>
+              <span class="project-timeline">{{ i.date | replace: "Enero", "January" | replace: "Febrero", "February" | replace: "Marzo", "March" | replace: "Abril", "April" | replace: "Mayo", "May" | replace: "Junio", "June" | replace: "Julio", "July" | replace: "Agosto", "August" | replace: "Septiembre", "September" | replace: "Octubre", "October" | replace: "Noviembre", "November" | replace: "Diciembre", "December" }}</span>
+            </div>
+          </div>
+          <hr>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+</article>
