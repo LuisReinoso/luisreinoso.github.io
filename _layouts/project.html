@@ -38,7 +38,7 @@ layout: default
                 {% endfor %}
                 {% if p_url == nil %}{% assign p_url = i.url %}{% endif %}
 								{% if p_url == nil %}{% assign p_url = i.github %}{% endif %}
-                {% if p_url %}<a class="project-detail" href="{{ p_url }}">{% endif %}
+                {% if p_url %}<a class="project-detail" href="{{ p_url }}" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ i.name | escape }}" data-umami-event-destino="titulo">{% endif %}
     			<h3 class="project-headlines">{{ i.name }}</h3>
     			{% if p_url %} </a> {% endif %}
     			<div class="project-content">
@@ -56,10 +56,10 @@ layout: default
 					</div>
 					<div class="project-footer">
 						{% if i.url %}
-						<a href="{{ i.url }}" class="project-link mr-4" target="_blank">:earth_americas:</a>
+						<a href="{{ i.url }}" class="project-link mr-4" target="_blank" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ i.name | escape }}" data-umami-event-destino="sitio">:earth_americas:</a>
 						{% endif %}
 						{% if i.github %}
-						<a href="{{ i.github }}" class="project-link mr-4" target="_blank"><i class="fa fa-lg fa-github"></i></a>
+						<a href="{{ i.github }}" class="project-link mr-4" target="_blank" data-umami-event="proyecto-abrir" data-umami-event-proyecto="{{ i.name | escape }}" data-umami-event-destino="github"><i class="fa fa-lg fa-github"></i></a>
 						{% endif %}
 						{% if i.stars %}
 						<div class="stars">
