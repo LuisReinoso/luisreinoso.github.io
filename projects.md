@@ -11,3 +11,5 @@ Cosas que he construido desde 2015, casi todas con el código abierto. Hay exten
 navegador con miles de instalaciones, herramientas de Angular publicadas en npm, plugins
 de Obsidian, servidores que corren modelos en mi propia máquina y análisis de datos
 públicos del Ecuador. Usa las etiquetas para filtrar por tecnología.
+
+¿Buscas desarrollador o tienes una pregunta? Escríbeme a [lreinoso.calero@gmail.com](mailto:lreinoso.calero@gmail.com){: data-umami-event="contacto-correo"}.
